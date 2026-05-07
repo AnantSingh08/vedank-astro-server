@@ -1,0 +1,13 @@
+ktor:
+  development: true
+  deployment:
+    port: 8080
+    watch:
+      - classes
+      - resources
+  application:
+    modules:
+      - com.vedank.config.SerializationKt.configureSerialization
+      - com.vedank.config.WebsocketsKt.configureWebSockets
+      - com.vedank.StatusPagesKt.configureStatusPages
+      - com.vedank.RoutingKt.configureRouting

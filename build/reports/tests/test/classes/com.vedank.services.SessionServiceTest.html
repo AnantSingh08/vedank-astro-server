@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Class com.vedank.services.SessionServiceTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class com.vedank.services.SessionServiceTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.vedank.services.html">com.vedank.services</a> &gt; SessionServiceTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">18</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.013s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">ACCEPT is normalized trim and case</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">ACCEPT transitions session to ACTIVE</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">LOW_BALANCE sent once when wallet below 2x price</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">REJECT transitions session to CANCELLED</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">endSession ignores REQUESTED session</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">endSession is idempotent</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">endSession sets ENDED from ACTIVE and is no-op for unknown id</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">endSession sets ENDED from CANCELLED</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">free seconds clamp consumes partial tick and charges remainder</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">handleBillingTick accumulates totalCost from wallet</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">handleBillingTick ignores non-ACTIVE</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">handleLowBalance ends session</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">insufficient funds ends session without duplicate LOW_BALANCE spam</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">missing sessionId throws IllegalStateException</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">returned session carries correct userId and astrologerId</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">second ACCEPT throws invalid state transition</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">unknown action throws IllegalArgumentException</td>
+<td class="success">0s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">wallet and totalCost move together on paid tick</td>
+<td class="success">0.004s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre id="class-stdout">endSession: ignored non-terminal state REQUESTED for 5c670202-5d9f-42dc-8bc9-3e9e7abad282
+BillingEngine: started for session 9c2d793c-0255-4ffd-a452-a5dbcc401329
+SessionService: billing tick 9c2d793c-0255-4ffd-a452-a5dbcc401329 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick 9c2d793c-0255-4ffd-a452-a5dbcc401329 → wallet=40.0, totalCost=10.0, amountDue=10.0
+SessionService: billing tick 58116565-2094-4b54-b174-100700e793be — consumed 5s free, 0s free remaining (was 5)
+BillingEngine: started for session 58116565-2094-4b54-b174-100700e793be
+SessionService: billing tick 58116565-2094-4b54-b174-100700e793be → wallet=95.0, totalCost=5.0, amountDue=5.0
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 — consumed 10s free, 0s free remaining (was 10)
+BillingEngine: started for session 3bd5dcac-323a-4b7d-98cc-af75699fdd23
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 → wallet=15.0, totalCost=0.0, amountDue=0.0
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 → wallet=5.0, totalCost=10.0, amountDue=10.0
+BillingEngine: started for session acc773f9-affe-4473-8011-06066338ba4c
+BillingEngine: started for session 049f5ceb-0ec2-4efd-9ef4-a6fe55b0796f
+BillingEngine: started for session f61e357a-f81b-4cf0-ab6c-ac00a6f4a3ff
+user-1 is not connected — SessionEnded not delivered
+astro-1 is not connected — SessionEnded not delivered
+BillingEngine: started for session 92168164-fa91-4df5-96f8-3819e2edb87f
+SessionService: billing tick 72109723-b998-4695-b903-fe774a67539c — consumed 0s free, 0s free remaining (was 0)
+BillingEngine: started for session 72109723-b998-4695-b903-fe774a67539c
+BillingEngine: stopped for session 72109723-b998-4695-b903-fe774a67539c
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 — consumed 0s free, 0s free remaining (was 0)
+BillingEngine: started for session c3ab5a87-7069-418b-90d0-1691efd9f536
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 → wallet=90.0, totalCost=10.0, amountDue=10.0
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 → wallet=80.0, totalCost=20.0, amountDue=10.0
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.1.0</a> at 01-May-2026, 7:06:46 pm</p>
+</div>
+</div>
+</body>
+</html>

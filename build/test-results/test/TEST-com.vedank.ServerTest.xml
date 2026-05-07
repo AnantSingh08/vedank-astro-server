@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vedank.ServerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-01T13:36:45.819Z" hostname="Anants-MacBook-Pro.local" time="0.699">
+  <properties/>
+  <testcase name="test root endpoint" classname="com.vedank.ServerTest" time="0.699"/>
+  <system-out><![CDATA[2026-05-01 19:06:46.471 [DefaultDispatcher-worker-1 @call-context#3] INFO  io.ktor.test - Application started in 0.123 seconds.
+2026-05-01 19:06:46.474 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at http://localhost:80
+2026-05-01 19:06:46.474 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

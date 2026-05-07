@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vedank.services.SessionServiceTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-05-01T13:36:46.529Z" hostname="Anants-MacBook-Pro.local" time="0.015">
+  <properties/>
+  <testcase name="endSession ignores REQUESTED session" classname="com.vedank.services.SessionServiceTest" time="0.003"/>
+  <testcase name="wallet and totalCost move together on paid tick" classname="com.vedank.services.SessionServiceTest" time="0.004"/>
+  <testcase name="free seconds clamp consumes partial tick and charges remainder" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="REJECT transitions session to CANCELLED" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="LOW_BALANCE sent once when wallet below 2x price" classname="com.vedank.services.SessionServiceTest" time="0.002"/>
+  <testcase name="second ACCEPT throws invalid state transition" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="ACCEPT transitions session to ACTIVE" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="endSession sets ENDED from ACTIVE and is no-op for unknown id" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="ACCEPT is normalized trim and case" classname="com.vedank.services.SessionServiceTest" time="0.001"/>
+  <testcase name="handleLowBalance ends session" classname="com.vedank.services.SessionServiceTest" time="0.001"/>
+  <testcase name="returned session carries correct userId and astrologerId" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="endSession is idempotent" classname="com.vedank.services.SessionServiceTest" time="0.001"/>
+  <testcase name="unknown action throws IllegalArgumentException" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="insufficient funds ends session without duplicate LOW_BALANCE spam" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="missing sessionId throws IllegalStateException" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="endSession sets ENDED from CANCELLED" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="handleBillingTick ignores non-ACTIVE" classname="com.vedank.services.SessionServiceTest" time="0.0"/>
+  <testcase name="handleBillingTick accumulates totalCost from wallet" classname="com.vedank.services.SessionServiceTest" time="0.001"/>
+  <system-out><![CDATA[endSession: ignored non-terminal state REQUESTED for 5c670202-5d9f-42dc-8bc9-3e9e7abad282
+BillingEngine: started for session 9c2d793c-0255-4ffd-a452-a5dbcc401329
+SessionService: billing tick 9c2d793c-0255-4ffd-a452-a5dbcc401329 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick 9c2d793c-0255-4ffd-a452-a5dbcc401329 → wallet=40.0, totalCost=10.0, amountDue=10.0
+SessionService: billing tick 58116565-2094-4b54-b174-100700e793be — consumed 5s free, 0s free remaining (was 5)
+BillingEngine: started for session 58116565-2094-4b54-b174-100700e793be
+SessionService: billing tick 58116565-2094-4b54-b174-100700e793be → wallet=95.0, totalCost=5.0, amountDue=5.0
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 — consumed 10s free, 0s free remaining (was 10)
+BillingEngine: started for session 3bd5dcac-323a-4b7d-98cc-af75699fdd23
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 → wallet=15.0, totalCost=0.0, amountDue=0.0
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick 3bd5dcac-323a-4b7d-98cc-af75699fdd23 → wallet=5.0, totalCost=10.0, amountDue=10.0
+BillingEngine: started for session acc773f9-affe-4473-8011-06066338ba4c
+BillingEngine: started for session 049f5ceb-0ec2-4efd-9ef4-a6fe55b0796f
+BillingEngine: started for session f61e357a-f81b-4cf0-ab6c-ac00a6f4a3ff
+user-1 is not connected — SessionEnded not delivered
+astro-1 is not connected — SessionEnded not delivered
+BillingEngine: started for session 92168164-fa91-4df5-96f8-3819e2edb87f
+SessionService: billing tick 72109723-b998-4695-b903-fe774a67539c — consumed 0s free, 0s free remaining (was 0)
+BillingEngine: started for session 72109723-b998-4695-b903-fe774a67539c
+BillingEngine: stopped for session 72109723-b998-4695-b903-fe774a67539c
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 — consumed 0s free, 0s free remaining (was 0)
+BillingEngine: started for session c3ab5a87-7069-418b-90d0-1691efd9f536
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 → wallet=90.0, totalCost=10.0, amountDue=10.0
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 — consumed 0s free, 0s free remaining (was 0)
+SessionService: billing tick c3ab5a87-7069-418b-90d0-1691efd9f536 → wallet=80.0, totalCost=20.0, amountDue=10.0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

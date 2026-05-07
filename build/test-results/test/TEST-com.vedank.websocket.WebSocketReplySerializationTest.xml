@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vedank.websocket.WebSocketReplySerializationTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-05-01T13:36:46.545Z" hostname="Anants-MacBook-Pro.local" time="0.005">
+  <properties/>
+  <testcase name="encodes SessionUpdated with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.004"/>
+  <testcase name="encodes LowBalance with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <testcase name="encodes SessionStarted with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <testcase name="encodes Ack with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <testcase name="encodes SessionEnded with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <testcase name="encodes SessionCreated with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <testcase name="encodes SessionIncoming with correct type discriminator" classname="com.vedank.websocket.WebSocketReplySerializationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
